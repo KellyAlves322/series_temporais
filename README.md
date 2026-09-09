@@ -1,13 +1,13 @@
 # series_temporais
 Previsão de demanda de táxis usando séries temporais e Machine Learning. O projeto inclui limpeza e transformação de dados, reamostragem horária, análise exploratória, criação de features temporais e treinamento de modelos como LightGBM para estimar o número de pedidos ao longo do tempo.
 
-# 🚕 Previsão de Demanda — Sweet Lift Taxi (Time Series + ML)
+# Previsão de Demanda — Sweet Lift Taxi (Time Series + ML)
 
 Este repositório contém um projeto de previsão de demanda da empresa **Sweet Lift Taxi**, utilizando análise de séries temporais e algoritmos de Machine Learning para estimar o número de pedidos por hora.
 
 ---
 
-## 📁 Conteúdo do Projeto
+##  Conteúdo do Projeto
 
 - **notebook.ipynb**
   - Descrição do problema e contexto da empresa
@@ -28,7 +28,7 @@ Este repositório contém um projeto de previsão de demanda da empresa **Sweet 
 
 ---
 
-## 🧰 Bibliotecas Utilizadas
+## Bibliotecas Utilizadas
 
 - `pandas`
 - `numpy`
@@ -40,7 +40,7 @@ Este repositório contém um projeto de previsão de demanda da empresa **Sweet 
 
 ---
 
-## 🎯 Objetivos do Projeto
+## Objetivos do Projeto
 
 - Tratar e preparar dados de séries temporais
 - Criar features temporais que ajudem na previsão
@@ -50,7 +50,7 @@ Este repositório contém um projeto de previsão de demanda da empresa **Sweet 
 
 ---
 
-## 🚀 Como Executar
+## Como Executar
 
 1. Instale as dependências:
    ```bash
